@@ -5,7 +5,7 @@ export function Footer() {
                 <div className="border-x border-border">
                     <div className="max-w-3xl mx-auto gap-10 sm:gap-16 px-4 sm:px-7 py-4 md:py-7">
                         <p>
-                            2026 © Designed by{' '}
+                            2026 © Евгений Лубяной · Designed by{' '}
                             <a
                                 href="https://shadcnspace.com/"
                                 target="_blank"
@@ -13,8 +13,7 @@ export function Footer() {
                                 className="hover:text-primary"
                             >
                                 shadcnspace.com
-                            </a>{' '}
-                            — All rights reserved{' '}
+                            </a>
                         </p>
                     </div>
                 </div>
