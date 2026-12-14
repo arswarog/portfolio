@@ -4,30 +4,27 @@ import { ServiceBadge } from './service-badge';
 export function AboutMeBlock() {
     return (
         <AboutMeContainer>
-            <div className="flex flex-col gap-4">
+            <div>
                 <p className="text-sm tracking-[2px] text-primary uppercase font-medium">Обо мне</p>
-                <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-[32px]">
-                    Senior Frontend Engineer с 6 лет опыта в финтехе (coretech).
+                <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-[32px] py-5">
+                    Software Engineer
                 </h2>
-                <h3>
-                    Разрабатываю{' '}
-                    <span className="bg-[linear-gradient(90deg,_rgba(243,202,77,0.4)_0%,_rgba(243,202,77,0.05)_100%)]">
-                        высоконагруженные
-                    </span>{' '}
-                    инструменты для продуктовых команд, документирую решения и менторирую
-                    middle/junior разработчиков.
-                    <hr />
-                </h3>
-                <h5 className="text-secondary font-normal">
-                    Специализируюсь на{' '}
-                    <span className="bg-[linear-gradient(90deg,_rgba(243,202,77,0.4)_0%,_rgba(243,202,77,0.05)_100%)]">
-                        проектировании
-                    </span>{' '}
-                    frontend-архитектуры (
-                    <span className="border-b-2">модульность, AFF, BFF, стейт менеджеры</span>),
-                    стандартизации контрактов с backend и внедрении инженерных практик (
-                    <span className="border-b-2">TDD, CI/CD, performance audit</span>).
-                </h5>
+                <p className="text-xl text-primary py-1">
+                    Работаю с продуктом напрямую: собираю требования, адаптирую архитектуру под
+                    масштаб нагрузки, провожу постмортемы и менторирую команду.
+                </p>
+                <p className="text-xl text-primary py-1">Использую агентскую разработку и SDD.</p>
+                <p className="text-xl text-primary py-1">
+                    Строю инженерную культуру через code review, ADR, линтинг и тесты (кубки и
+                    пирамиды тестирования).
+                </p>
+                <p className="text-xl text-primary py-1">
+                    Проектирую надёжные распределённые бэкенды (NestJS, PostgreSQL, Redis) и
+                    BFF-слои.
+                </p>
+                <p className="text-xl text-primary py-1">
+                    Автоматизирую CI/CD (GitHub Actions, GitLab CI, Docker).
+                </p>
             </div>
             <div className="flex flex-col gap-4">
                 <p className="text-sm tracking-[2px] text-primary uppercase font-medium">Навыки</p>
@@ -35,19 +32,19 @@ export function AboutMeBlock() {
                     <ServiceBadge>Agentic programming</ServiceBadge>
                     <ServiceBadge>Архитектура</ServiceBadge>
                     <ServiceBadge>RAG</ServiceBadge>
-                    <ServiceBadge>React</ServiceBadge>
+                    <ServiceBadge>NestJS</ServiceBadge>
+                    <ServiceBadge>Node.js</ServiceBadge>
+                    <ServiceBadge>PostgreSQL</ServiceBadge>
+                    <ServiceBadge>Redis</ServiceBadge>
                     <ServiceBadge>TypeScript</ServiceBadge>
+                    <ServiceBadge>React</ServiceBadge>
+                    <ServiceBadge>Frontend-архитектура</ServiceBadge>
                     <ServiceBadge>Docker</ServiceBadge>
                     <ServiceBadge>CI/CD</ServiceBadge>
-                    <ServiceBadge>UX</ServiceBadge>
-                    <ServiceBadge>GIT</ServiceBadge>
-                    <ServiceBadge>Node.js</ServiceBadge>
-                    <ServiceBadge>State manager</ServiceBadge>
                     <ServiceBadge>REST</ServiceBadge>
                     <ServiceBadge>RxJs</ServiceBadge>
-                    <ServiceBadge>Redux</ServiceBadge>
-                    <ServiceBadge>FSD</ServiceBadge>
-                    <ServiceBadge>FEOD</ServiceBadge>
+                    <ServiceBadge>GIT</ServiceBadge>
+                    <ServiceBadge>UX</ServiceBadge>
                 </div>
             </div>
         </AboutMeContainer>

@@ -1,24 +1,25 @@
 # Евгений Лубяной
 
-**Senior Web Developer** · Краснодар
+**Software Engineer** · Краснодар
 
 [GitHub](https://github.com/arswarog) · [Хабр Карьера](https://career.habr.com/arswarog) ·
 [Telegram](https://t.me/arswarog)
 
 ## Обо мне
 
-Senior Frontend Engineer с 6 лет опыта в финтехе (coretech).
+Software Engineer с 10+ годами опыта, из них 6 лет — в финтехе (coretech).
 
 Разрабатываю **высоконагруженные** инструменты для продуктовых команд, документирую решения и
 менторирую middle/junior разработчиков.
 
-Специализируюсь на **проектировании** frontend-архитектуры (модульность, AFF, BFF, стейт менеджеры),
+Специализируюсь на **проектировании** архитектуры приложений (модульность, BFF, стейт менеджеры),
 стандартизации контрактов с backend и внедрении инженерных практик (TDD, CI/CD, performance audit).
 
 ## Навыки
 
-`Agentic programming` · `Архитектура` · `RAG` · `React` · `TypeScript` · `Docker` · `CI/CD` · `UX` ·
-`GIT` · `Node.js` · `State manager` · `REST` · `RxJs` · `Redux` · `FSD` · `FEOD`
+`Agentic programming` · `Архитектура` · `RAG` · `NestJS` · `Node.js` · `PostgreSQL` · `Redis` ·
+`TypeScript` · `React` · `Frontend-архитектура` · `Docker` · `CI/CD` · `REST` · `RxJs` · `GIT` ·
+`UX`
 
 ## Опыт работы
 

@@ -20,7 +20,7 @@ export function HeroSectionBlock() {
                 </div>
                 <div className="flex flex-col gap-2 sm:gap-3 items-center text-center xs:items-start">
                     <h1>Евгений Лубяной</h1>
-                    <p className="text-violet-700 font-normal">Senior Web Developer</p>
+                    <p className="text-violet-700 font-normal">Software Engineer</p>
                     <div className="flex items-center gap-2">
                         <img
                             src={assetUrl('/images/icon/map-icon.svg')}
