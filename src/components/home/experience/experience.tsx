@@ -21,7 +21,7 @@ export function Experience({ role, location, time, company, children }: Experien
                     </p>
                 </div>
             </div>
-            <ul>{children}</ul>
+            {children}
         </div>
     );
 }
